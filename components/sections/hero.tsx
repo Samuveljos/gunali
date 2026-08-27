@@ -3,7 +3,7 @@
 import { motion, type Variants } from "framer-motion";
 import { buttonVariants } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, Download, Eye } from "lucide-react";
+import { ArrowRight, Download, Eye, Github, Linkedin, Twitter, Mail } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
@@ -51,14 +51,39 @@ export function Hero() {
             animate="visible"
             className="flex flex-col space-y-6 max-w-2xl"
           >
-            <motion.div variants={itemVariants}>
-              <Badge variant="secondary" className="px-3 py-1 rounded-full bg-primary/10 text-primary hover:bg-primary/20 border-primary/20">
-                <span className="relative flex h-2 w-2 mr-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-                </span>
-                AVAILABLE FOR OPPORTUNITIES
-              </Badge>
+            <motion.div variants={itemVariants} className="relative inline-flex items-center mt-8">
+              {/* Vertical Animated Social Menu Bar */}
+              <motion.div 
+                initial={{ opacity: 0, x: -50 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.8, delay: 0.6 }}
+                className="absolute -left-6 md:-left-12 -top-16 flex flex-col items-center gap-4"
+              >
+                <div className="w-[1px] h-12 bg-gradient-to-b from-transparent to-primary/50" />
+                <div className="flex flex-col gap-4">
+                  <a href="https://github.com/Samuveljos" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-all hover:-translate-y-1 transform duration-300 hover:scale-110">
+                    <Github className="w-5 h-5" />
+                  </a>
+                  <a href="#" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-all hover:-translate-y-1 transform duration-300 hover:scale-110">
+                    <Linkedin className="w-5 h-5" />
+                  </a>
+                  <a href="#" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-all hover:-translate-y-1 transform duration-300 hover:scale-110">
+                    <Twitter className="w-5 h-5" />
+                  </a>
+                </div>
+                <div className="w-[1px] h-12 bg-gradient-to-t from-transparent to-primary/50" />
+              </motion.div>
+
+              <div className="flex items-center gap-3 relative z-10">
+                <div className="h-[1px] w-8 bg-gradient-to-r from-transparent to-primary/50 hidden md:block" />
+                <Badge variant="secondary" className="px-4 py-1.5 rounded-full bg-primary/10 text-primary hover:bg-primary/20 border-primary/20 backdrop-blur-sm shadow-sm shadow-primary/5 transition-all">
+                  <span className="relative flex h-2 w-2 mr-2.5">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                  </span>
+                  AVAILABLE FOR OPPORTUNITIES
+                </Badge>
+              </div>
             </motion.div>
 
             <motion.div variants={itemVariants} className="space-y-4">
