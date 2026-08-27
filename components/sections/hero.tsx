@@ -3,7 +3,7 @@
 import { motion, type Variants } from "framer-motion";
 import { buttonVariants } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, Download, Eye, Github, Linkedin, Twitter, Mail } from "lucide-react";
+import { ArrowRight, Download, Eye } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
@@ -51,28 +51,47 @@ export function Hero() {
             animate="visible"
             className="flex flex-col space-y-6 max-w-2xl"
           >
-            <motion.div variants={itemVariants} className="relative inline-flex items-center mt-8">
-              {/* Vertical Animated Social Menu Bar */}
-              <motion.div 
-                initial={{ opacity: 0, x: -50 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8, delay: 0.6 }}
-                className="absolute -left-6 md:-left-12 -top-16 flex flex-col items-center gap-4"
-              >
-                <div className="w-[1px] h-12 bg-gradient-to-b from-transparent to-primary/50" />
-                <div className="flex flex-col gap-4">
-                  <a href="https://github.com/Samuveljos" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-all hover:-translate-y-1 transform duration-300 hover:scale-110">
-                    <Github className="w-5 h-5" />
-                  </a>
-                  <a href="#" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-all hover:-translate-y-1 transform duration-300 hover:scale-110">
-                    <Linkedin className="w-5 h-5" />
-                  </a>
-                  <a href="#" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-all hover:-translate-y-1 transform duration-300 hover:scale-110">
-                    <Twitter className="w-5 h-5" />
-                  </a>
-                </div>
-                <div className="w-[1px] h-12 bg-gradient-to-t from-transparent to-primary/50" />
-              </motion.div>
+            <motion.div variants={itemVariants} className="relative inline-flex items-center">
+              {/* Large Attractive Abstract Tech Element */}
+              <div className="absolute -top-24 -left-12 md:-top-32 md:-left-20 w-48 h-48 md:w-64 md:h-64 pointer-events-none opacity-60">
+                {/* Glowing backdrop */}
+                <div className="absolute inset-0 bg-primary/10 rounded-full blur-3xl" />
+                
+                {/* Concentric rotating rings */}
+                <div className="absolute inset-0 rounded-full border-[1px] border-primary/20" />
+                <div className="absolute inset-4 rounded-full border-[1px] border-dashed border-primary/30 animate-[spin_60s_linear_infinite]" />
+                <div className="absolute inset-10 rounded-full border-[1px] border-cyan-500/20 animate-[spin_40s_linear_infinite_reverse]" />
+                
+                {/* Crosshairs */}
+                <div className="absolute top-1/2 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
+                <div className="absolute top-0 left-1/2 w-[1px] h-full bg-gradient-to-b from-transparent via-primary/40 to-transparent" />
+                
+                {/* Floating SVGs */}
+                <motion.div
+                  animate={{ rotate: 360 }}
+                  transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+                  className="absolute top-8 left-8 text-primary/60"
+                >
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+                    <path d="M12 2v20M17 5l-10 14M22 12H2M20 19L4 5" />
+                  </svg>
+                </motion.div>
+                <motion.div
+                  animate={{ y: [0, -8, 0], opacity: [0.4, 0.8, 0.4] }}
+                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                  className="absolute bottom-8 right-8 text-cyan-400/70"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <path d="m18 16 4-4-4-4"/>
+                    <path d="m6 8-4 4 4 4"/>
+                    <path d="m14.5 4-5 16"/>
+                  </svg>
+                </motion.div>
+
+                {/* Accent lines trailing off */}
+                <div className="absolute top-1/2 right-[-20%] w-24 h-[1px] bg-gradient-to-r from-primary/40 to-transparent" />
+                <div className="absolute bottom-[-10%] left-1/2 w-[1px] h-24 bg-gradient-to-b from-primary/40 to-transparent" />
+              </div>
 
               <div className="flex items-center gap-3 relative z-10">
                 <div className="h-[1px] w-8 bg-gradient-to-r from-transparent to-primary/50 hidden md:block" />
