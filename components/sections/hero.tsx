@@ -116,7 +116,7 @@ export function Hero() {
                 A passionate <span className="text-cyan-400">Frontend Developer</span>
               </h2>
               <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-                MCA graduate with hands-on experience building responsive applications using React.js, Next.js, TypeScript, JavaScript, and modern frontend technologies.
+                MCA fresher with hands-on frontend web development experience gained through internships and independent projects. Proficient in React.js, Next.js, TypeScript, JavaScript, Redux Toolkit, Tailwind CSS, TanStack Query, and Git.
               </p>
             </motion.div>
 

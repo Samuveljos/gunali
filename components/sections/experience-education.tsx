@@ -19,13 +19,13 @@ const education = [
   {
     degree: "Master of Computer Applications (MCA)",
     institution: "Sacred Heart College (Autonomous), Tirupattur",
-    date: "Completed April 2026",
+    date: "Expected Apr 2026",
     grade: "CGPA: 8.2",
   },
   {
     degree: "Diploma in Cyber Security",
     institution: "Sacred Heart College (Autonomous), Tirupattur",
-    date: "Completed April 2026",
+    date: "Expected Apr 2026",
     grade: "CGPA: 8.2",
   },
   {

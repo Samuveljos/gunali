@@ -39,7 +39,7 @@ export function About() {
             className="space-y-6 text-lg text-muted-foreground leading-relaxed"
           >
             <p>
-              As a Master of Computer Applications (MCA) graduate, I specialize in crafting engaging, responsive, and performant frontend experiences. My foundation in computer science principles drives my approach to writing clean, maintainable code.
+              As a Master of Computer Applications (MCA) fresher, I specialize in crafting engaging, responsive, and performant frontend experiences. My foundation in computer science principles drives my approach to writing clean, maintainable code.
             </p>
             <p>
               I focus on building modern web applications using <strong>React.js, Next.js, and TypeScript</strong>. From complex state management with Redux Toolkit and TanStack Query to seamless API and data integration, I ensure that the applications I build are both robust and scalable.
